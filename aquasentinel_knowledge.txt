@@ -1,0 +1,87 @@
+
+AquaSentinel AI - Project Knowledge
+
+ABOUT THE PROJECT
+
+AquaSentinel AI is an AI-powered water quality monitoring and analysis prototype developed to support United Nations Sustainable Development Goal 6: Clean Water and Sanitation.
+
+The project uses machine learning to analyse water quality measurements and predict water potability labels based on a labelled dataset.
+
+WATER QUALITY PARAMETERS
+
+1. pH:
+Measures how acidic or alkaline water is.
+
+2. Hardness:
+Indicates the concentration of dissolved minerals, mainly calcium and magnesium.
+
+3. Solids:
+Represents dissolved solids present in water.
+
+4. Chloramines:
+Chemical compounds used in water disinfection.
+
+5. Sulfate:
+A naturally occurring substance that can be present in water.
+
+6. Conductivity:
+Indicates the ability of water to conduct electricity due to dissolved ions.
+
+7. Organic Carbon:
+Represents organic carbon compounds present in water.
+
+8. Trihalomethanes:
+Chemical compounds that can form during water disinfection.
+
+9. Turbidity:
+Measures the cloudiness of water caused by suspended particles.
+
+MACHINE LEARNING COMPONENT
+
+AquaSentinel AI uses machine learning to predict water potability labels.
+
+The project compares four algorithms:
+- Random Forest
+- Logistic Regression
+- Decision Tree
+- Extra Trees Classifier
+
+The model uses nine water quality parameters as input features.
+
+The target column is Potability:
+0 = Non-potable
+1 = Potable
+
+The current selected model is Random Forest based on its macro F1-score in the test evaluation.
+
+CURRENT MODEL RESULTS
+
+Random Forest accuracy: 67.07%
+
+Random Forest potable-class recall: 29.69%
+
+Random Forest macro F1-score: 59.21%
+
+These results are from the held-out test dataset and do not guarantee performance on real-world water samples.
+
+WATER CONSERVATION
+
+- Avoid wasting water.
+- Repair leaking taps and pipes.
+- Use water efficiently.
+- Prevent chemicals and waste from entering water sources.
+- Support proper sanitation and wastewater treatment.
+
+SDG 6: CLEAN WATER AND SANITATION
+
+Sustainable Development Goal 6 focuses on ensuring availability and sustainable management of water and sanitation for all.
+
+IMPORTANT SAFETY LIMITATION
+
+AquaSentinel AI is an educational machine learning prototype.
+
+Its predictions are based on patterns in the training dataset. They are not official drinking-water safety assessments.
+
+Do not use the chatbot or model prediction alone to decide whether water is safe to drink.
+
+Laboratory testing and applicable water quality standards are necessary to assess drinking-water safety.
